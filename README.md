@@ -2,7 +2,7 @@
 
 Gives every image and video you save from Pinterest a short, unique name.
 
-**Coming soon to the Chrome Web Store.** The link will be added here when it's live.
+**[Get it from the Chrome Web Store](https://chromewebstore.google.com/detail/ahanhknhmplebnacdmbnehhamnabpflj)**
 
 This page is only for anyone curious about how it works.
 
